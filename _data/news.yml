@@ -1,6 +1,8 @@
 # Newest first. HTML is allowed in `text` (e.g. links).
 # Conventions: talk titles in "<em>...</em>"; conference/workshop names in <strong> with a link; university names in <strong>.
 - date: "November 2026"
+  text: 'Serving on the program committees of <strong><a href="https://iscaconf.org/isca2027/">ISCA 2027</a></strong>, <strong><a href="https://klab-ai3.github.io/ics2027/">ICS 2027</a></strong>, and <strong><a href="https://dac.com/2027">DAC 2027</a></strong>.'
+- date: "November 2026"
   text: 'Presented "<em>Fast, Efficient, and Low-Cost Computing Systems for Health and Life Sciences</em>" at the <strong><a href="https://sites.google.com/bu.edu/micro-showcase2026">Job Candidate Showcase</a></strong> at <strong><a href="https://microarch.org/micro59/">MICRO 2026</a></strong> in Athens, Greece.'
 - date: "November 2026"
   text: 'We organized the fourth <strong><a href="https://events.safari.ethz.ch/micro26-arch4health/">Arch4Health</a></strong> workshop in conjunction with <strong><a href="https://microarch.org/micro59/">MICRO 2026</a></strong> in Athens, Greece.'
